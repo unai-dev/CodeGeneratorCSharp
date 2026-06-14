@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="CodeGenerator.Core/CodeGenerator.Core.csproj" Id="920af4dc-8b05-49fb-a268-c366947a2f31" />
+  <Project Path="CodeGenerator.Test/CodeGenerator.Test.csproj" Id="ee6ac2a1-68d8-46c5-a7d7-31137bc19392" />
+  <Project Path="CodeGenerator.Tools/CodeGenerator.Tools.csproj" Id="f94cd2f1-67d8-4dcc-9da6-1eb683dabd84" />
+  <Project Path="CodeGenerator.UI/CodeGenerator.UI.csproj" Id="11c33cba-312d-4c3f-b84d-e566e94a4b26" />
+</Solution>
