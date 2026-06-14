@@ -19,9 +19,11 @@ namespace CodeGenerator.UI.Forms
 
         private void F_GenerateObj_Load(object sender, EventArgs e)
         {
+            layCodePreview.Visibility = DevExpress.XtraLayout.Utils.LayoutVisibility.Never;
+
             oTables = MDR.GetTables(STV.CN);
 
-            cboTables.SelectedIndex = -1;
+
             cboTables.Properties.Items.Clear();
 
             foreach (O_TableInfo tbl in oTables)
@@ -53,6 +55,7 @@ namespace CodeGenerator.UI.Forms
 
         private void btnClose_ItemClick(object sender, DevExpress.XtraBars.ItemClickEventArgs e)
         {
+            XtraMessageBox.Show("Formulario cerrado con exito");
             this.Close();
         }
 
@@ -76,6 +79,12 @@ namespace CodeGenerator.UI.Forms
             {
                 XtraMessageBox.Show(ex.Message);
             }
+        }
+
+        private void btnCodePreview_Click(object sender, EventArgs e)
+        {
+            layShowPreview.Visibility = DevExpress.XtraLayout.Utils.LayoutVisibility.Never;
+            layCodePreview.Visibility = DevExpress.XtraLayout.Utils.LayoutVisibility.Always;
         }
     }
 }
